@@ -1,0 +1,157 @@
+
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+
+.navbar{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 40px;
+}
+
+.nav-links{
+    display:flex;
+    gap:20px;
+    list-style:none;
+}
+
+.user-btn{
+    background:#e6f7ff;
+    border:none;
+    padding:8px 15px;
+    border-radius:10px;
+    cursor:pointer;
+}
+
+
+.hero{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    padding:60px;
+    max-width:1200px;
+    margin:auto;
+    margin-top:50px;
+}
+
+.hero-text{
+    max-width:500px;
+}
+
+.hero-text h1{
+    font-size:46px;
+    margin-bottom:25px;
+}
+
+.hero-text span{
+    color:#00aaff;
+}
+
+.hero-text p{
+    margin-bottom:20px;
+    line-height:1.6;
+    font-size:20px;
+}
+
+
+
+.cta-btn{
+    background:#00aaff;
+    color:white;
+    border:none;
+    padding:12px 22px;
+    border-radius:10px;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.cta-btn:hover{
+    transform:scale(1.08);
+}
+
+
+
+.container{
+    width:350px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.container img{
+    width:350px;
+    animation: orbitAndSqueeze 2s infinite linear;
+}
+
+@keyframes orbitAndSqueeze {
+    0% {
+        
+        transform: rotate(0deg) translateX(30px) rotate(0deg) scale(1, 1);
+    }
+    25% {
+        transform: rotate(90deg) translateX(30px) rotate(-90deg) scale(1, 1);
+    }
+    50% {
+        transform: rotate(180deg) translateX(30px) rotate(-180deg) scale(1, 1);
+    }
+    75% {
+        transform: rotate(270deg) translateX(30px) rotate(-270deg) scale(1, 1);
+    }
+    90% {
+        transform: rotate(324deg) translateX(30px) rotate(-324deg) scale(0.7, 1.3);
+    }
+    100% {
+        transform: rotate(360deg) translateX(30px) rotate(-360deg) scale(1, 1);
+    }
+}
+
+
+@media(max-width:1024px){
+
+    .hero{
+        padding:40px;
+    }
+
+    .hero-text h1{
+        font-size:34px;
+    }
+
+    .container img{
+        width:280px;
+    }
+
+}
+
+
+@media(max-width:768px){
+
+    .nav-links{
+        display:none;
+    }
+
+    .hero{
+        flex-direction:column;
+        text-align:center;
+        gap:40px;
+        padding:30px;
+    }
+
+    .hero-text h1{
+        font-size:32px;
+    }
+
+    .hero-text p{
+        font-size:18px;
+    }
+
+    .container img{
+        width:220px;
+    }
+
+}
